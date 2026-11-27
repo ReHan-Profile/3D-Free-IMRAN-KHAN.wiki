@@ -1,7 +1,7 @@
 Welcome to the 3D-Free-IMRAN-KHAN wiki!
 # 🔥 3D Free IMRAN KHAN - Wiki
 
-![Logo](logo.jpg)
+![Logo](https://raw.githubusercontent.com/ReHan-Profile/3D-Free-IMRAN-KHAN/main/logo.jpg)
 
 ✊ Unite with us for Imran Khan's freedom and justice.
 
