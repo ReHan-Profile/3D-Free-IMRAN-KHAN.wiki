@@ -1,4 +1,4 @@
-Welcome to the 3D-Free-IMRAN-KHAN wiki!
+عمران خان کی رہائی اور انصاف کی فراہمی کی اس جدوجہد میں ہمارا ساتھ دیں 
 # 🔥 3D Free IMRAN KHAN - Wiki
 
 ![Logo](https://raw.githubusercontent.com/ReHan-Profile/3D-Free-IMRAN-KHAN/main/logo.jpg)
